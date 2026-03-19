@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">ListaPlanetas</string>
+
+    <string name="Jupiter">Jupiter</string>
+
+    <string name="jupiter_carac1">Júpiter é o maior planeta do Sistema Solar</string>
+    <string name="jupiter_carac2">Não possui uma superfície sólida</string>
+    <string name="jupiter_carac3">Apresenta uma intensa atividade atmosférica</string>
+
+    <string name="Marte">Marte</string>
+
+    <string name="marte_carac1">Conhecido como planeta vermelho</string>
+    <string name="marte_carac2">Possui montanhas e vales gigantes</string>
+    <string name="marte_carac3">Possibilidade de água congelada</string>
+
+    <string name="Mercurio">Mercurio</string>
+
+    <string name="mercurio_carac1">Planeta mais próximo do Sol</string>
+    <string name="mercurio_carac2">Não possui atmosfera significativa</string>
+    <string name="mercurio_carac3">Grande variação de temperatura</string>
+
+    <string name="Netuno">Netuno</string>
+
+    <string name="netuno_carac1">Planeta mais distante do Sol</string>
+    <string name="netuno_carac2">Ventos mais rápidos do sistema solar</string>
+    <string name="netuno_carac3">Coloração azul intensa</string>
+
+    <string name="Saturno">Saturno</string>
+
+    <string name="saturno_carac1">Famoso por seus anéis</string>
+    <string name="saturno_carac2">Planeta gasoso</string>
+    <string name="saturno_carac3">Possui muitas luas</string>
+
+    <string name="Terra">Terra</string>
+
+
+    <string name="terra_carac1">Possui água em estado líquido</string>
+    <string name="terra_carac2">Atmosfera rica em oxigênio</string>
+    <string name="terra_carac3">Abriga vida</string>
+
+    <string name="Urano">Urano</string>
+
+    <string name="urano_carac1">Rotação inclinada (quase de lado)</string>
+    <string name="urano_carac2">Possui coloração azul-esverdead</string>
+    <string name="urano_carac3">Muito frio</string>
+
+    <string name="Venus">Venus</string>
+
+    <string name="venus_carac1">Planeta mais quente do sistema solar</string>
+    <string name="venus_carac2">Atmosfera densa rica em dióxido de carbono</string>
+    <string name="venus_carac3">Rotação muito lenta</string>
+
+
+
+
+
+</resources>
